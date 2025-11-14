@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import 'react-toastify/dist/ReactToastify.css';
+
+body{
+    background-color: black;
+    font-size: 17px;
+   
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+}
+
+
